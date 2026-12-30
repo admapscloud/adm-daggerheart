@@ -2,7 +2,7 @@
 
 Готовая сборка Daggerheart для Foundry VTT 13: система, модули, карты, снаряжение, противники, звуки и уже настроенный мир.
 
-**[Скачать полный архив](https://github.com/admapscloud/adm-daggerheart/releases/download/v0.1.0/ADM_Daggerheart.zip)** (около 570 МБ)
+**[Скачать полный архив](https://github.com/admapscloud/adm-daggerheart/releases/download/v0.1.1/ADM_Daggerheart.zip)** (около 570 МБ)
 
 ## Установка
 
